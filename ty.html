@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма реєстрації</title>
+</head>
+
+<body>
+
+    <h2>Форма реєстрації</h2>
+
+    <form>
+
+        <label for="firstName">Ім'я:</label><br>
+        <input type="text" id="firstName"><br><br>
+
+        <label for="lastName">Прізвище:</label><br>
+        <input type="text" id="lastName"><br><br>
+
+        <label for="email">Електронна пошта:</label><br>
+        <input type="email" id="email"><br><br>
+
+        <label for="password">Пароль:</label><br>
+        <input type="password" id="password"><br><br>
+
+        <label for="confirmPassword">Підтвердження паролю:</label><br>
+        <input type="password" id="confirmPassword"><br><br>
+
+        <label for="age">Вік:</label><br>
+        <input type="number" id="age" min="1" max="100"><br><br>
+
+        <label for="gender">Стать:</label><br>
+        <select id="gender">
+            <option value="male">Чоловіча</option>
+            <option value="female">Жіноча</option>
+            <option value="other">Інша</option>
+        </select><br><br>
+
+        <label for="terms">
+            Я погоджуюсь з умовами використання
+        </label>
+        <input type="checkbox" id="terms"><br><br>
+
+        <button type="submit">Зареєструватися</button>
+
+    </form>
+
+</body>
+</html>
+
+
